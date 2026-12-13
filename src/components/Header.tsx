@@ -14,27 +14,8 @@ import {
   SocialIcon,
 } from "./Icons";
 
-const languages = ["AZ", "EN", "RU"] as const;
-
-// Browsers ship inconsistent "az" locale data, so the date is formatted by hand.
-const AZ_MONTHS = [
-  "yanvar", "fevral", "mart", "aprel", "may", "iyun",
-  "iyul", "avqust", "sentyabr", "oktyabr", "noyabr", "dekabr",
-];
-const AZ_DAYS = ["Bazar", "Bazar ertəsi", "Çərşənbə axşamı", "Çərşənbə", "Cümə axşamı", "Cümə", "Şənbə"];
-
-function useToday() {
-  const [today, setToday] = useState("");
-  useEffect(() => {
-    const d = new Date();
-    setToday(`${d.getDate()} ${AZ_MONTHS[d.getMonth()]} ${d.getFullYear()}, ${AZ_DAYS[d.getDay()]}`);
-  }, []);
-  return today;
-}
-
 export default function Header() {
   const pathname = usePathname();
-  const today = useToday();
   const [scrolled, setScrolled] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -114,38 +95,6 @@ export default function Header() {
   return (
     <>
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
-        {/* Utility bar — scrolls away, main bar stays sticky */}
-        <div className="topbar">
-          <div className="container topbar__inner">
-            <span className="topbar__date">{today || " "}</span>
-            <div className="topbar__right">
-              <ul className="socials" aria-label="Sosial şəbəkələr">
-                {socials.map((s) => (
-                  <li key={s.name}>
-                    <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}>
-                      <SocialIcon name={s.icon} />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-              <div className="lang" role="group" aria-label="Dil seçimi">
-                {languages.map((l) => (
-                  <button
-                    key={l}
-                    type="button"
-                    className={l === "AZ" ? "is-active" : ""}
-                    aria-pressed={l === "AZ"}
-                    disabled={l !== "AZ"}
-                    title={l === "AZ" ? "Azərbaycan dili" : "Tezliklə"}
-                  >
-                    {l}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
         <div className="mainbar">
           <div className="container mainbar__inner">
             <Link href="/" className="brand" aria-label="GOALX — Ana səhifə">
