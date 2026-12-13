@@ -12,8 +12,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "ASport — Futbol və idman xəbərləri",
-    template: "%s | ASport",
+    default: "GOALX — Futbol və idman xəbərləri",
+    template: "%s | GOALX",
   },
   description: "Azərbaycan və dünya futbolu, eləcə də digər idman növləri üzrə ən son xəbərlər.",
 };
