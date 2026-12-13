@@ -19,8 +19,8 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <Link href="/" aria-label="ASport — Ana səhifə">
-            <Image src="/logo.png" alt="ASport" width={500} height={109} className="footer__logo" />
+          <Link href="/" aria-label="GOALX — Ana səhifə">
+            <Image src="/logo.png" alt="GOALX" width={1000} height={203} className="footer__logo" />
           </Link>
           <p className="footer__about">
             Azərbaycan və dünya futbolu, eləcə də digər idman növləri üzrə ən son xəbərlər, müsahibələr və
@@ -62,7 +62,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__col">
-          <h2 className="footer__heading">ASport</h2>
+          <h2 className="footer__heading">GOALX</h2>
           <ul>
             {companyLinks.map((c) => (
               <li key={c.href}>
@@ -75,7 +75,7 @@ export default function Footer() {
 
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <p>© {year} ASport.az — Bütün hüquqlar qorunur.</p>
+          <p>© {year} GOALX.az — Bütün hüquqlar qorunur.</p>
           <p className="footer__note">Materiallardan istifadə zamanı istinad mütləqdir.</p>
           <a href="#top" className="to-top" aria-label="Yuxarı qalx">
             <ArrowUp width={18} height={18} />

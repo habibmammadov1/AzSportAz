@@ -148,8 +148,8 @@ export default function Header() {
 
         <div className="mainbar">
           <div className="container mainbar__inner">
-            <Link href="/" className="brand" aria-label="ASport — Ana səhifə">
-              <Image src="/logo.png" alt="ASport" width={500} height={109} priority className="brand__img" />
+            <Link href="/" className="brand" aria-label="GOALX — Ana səhifə">
+              <Image src="/logo.png" alt="GOALX" width={1000} height={203} priority className="brand__img" />
             </Link>
 
             <nav className="nav" aria-label="Əsas menyu">
@@ -264,7 +264,7 @@ export default function Header() {
         inert={!drawerOpen}
       >
         <div className="drawer__head">
-          <Image src="/logo.png" alt="ASport" width={500} height={109} className="drawer__logo" />
+          <Image src="/logo.png" alt="GOALX" width={1000} height={203} className="drawer__logo" />
           <button type="button" className="icon-btn" aria-label="Menyunu bağla" onClick={() => setDrawerOpen(false)}>
             <CloseIcon />
           </button>
