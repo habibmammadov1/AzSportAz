@@ -4,10 +4,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = { title: "Əlaqə" };
 
 const info = [
-  { label: "Ad", value: "Goalx.az" },
-  { label: "VÖEN", value: "7300902172" },
-  { label: "Domen adının sahibi", value: "Azər Quliyev" },
-  { label: "Məsul redaktor", value: "Quliyev Azər İsmayıl oğlu" },
+  { label: "Adı", value: "AZƏR QULİYEV İSMAYIL OĞLU" },
+  { label: "VÖEN-i", value: "7300902172" },
+  { label: "Domen adının sahibi", value: "AZƏR QULİYEV İSMAYIL OĞLU" },
+  { label: "Məsul redaktorun soyadı, adı və atasının adı", value: "Quliyev Azər İsmayıl oğlu" },
 ];
 
 export default function ContactPage() {
@@ -24,9 +24,9 @@ export default function ContactPage() {
           </div>
         ))}
         <div className={styles.row}>
-          <dt>Ünvan və əlaqə</dt>
+          <dt>Onlayn media subyektinin fəaliyyət göstərdiyi ünvan və əlaqə vasitələri</dt>
           <dd className={styles.contacts}>
-            <span>Arena Plaza</span>
+            <span>Bakı, Yasamal, Həsən bəy Zərdabi 78V</span>
             <a href="tel:+994554755887">055 475 58 87</a>
             <a href="mailto:rafaelmecidov9@gmail.com">rafaelmecidov9@gmail.com</a>
           </dd>
