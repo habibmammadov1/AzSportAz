@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { mainNav, otherCategory, otherNav, socials, isOtherSubcategory } from "@/lib/navigation";
+import { mainNav, otherCategory, otherNav, socials, isOtherSubcategory, contactNav } from "@/lib/navigation";
 import {
   ChevronDown,
   ChevronRight,
@@ -154,6 +154,15 @@ export default function Header() {
                     </div>
                   </div>
                 </li>
+                <li>
+                  <Link
+                    href={contactNav.href}
+                    className={`nav__link${isActive(contactNav.href) ? " is-active" : ""}`}
+                    aria-current={isActive(contactNav.href) ? "page" : undefined}
+                  >
+                    {contactNav.label}
+                  </Link>
+                </li>
               </ul>
             </nav>
 
@@ -265,6 +274,12 @@ export default function Header() {
                   </ul>
                 </div>
               </div>
+            </li>
+            <li>
+              <Link href={contactNav.href} className={`drawer__link${isActive(contactNav.href) ? " is-active" : ""}`}>
+                {contactNav.label}
+                <ChevronRight className="drawer__arrow" width={16} height={16} />
+              </Link>
             </li>
           </ul>
         </nav>
