@@ -37,6 +37,9 @@ export const otherNav: NavItem[] = [
   { label: "Cüdo", slug: "cudo" },
 ].map((item) => ({ ...item, href: `/category/${item.slug}` }));
 
+/** Shown in the main menu after "Digər", outside the dropdown. */
+export const contactNav: NavItem = { label: "Əlaqə", href: "/elaqe" };
+
 export const otherCategory: NavItem = {
   label: "Digər",
   href: "/category/diger",
